@@ -1,0 +1,192 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    list-style: none;
+    text-decoration: none;
+}
+
+body {
+    width: 100%;
+    background: url(../assests/img/galaxy.jpg) no-repeat;
+    background-size: cover;
+}
+
+.neptune {
+    width: 550px;
+    height: 550px;
+    margin: auto;
+    border-radius: 50%;
+    position: relative;
+    top: 40px;
+    animation: neptune 100s linear infinite;
+}
+
+.neptune img {
+    position: absolute;
+    width: 50px;
+    top: -25px;
+    left: 220px;
+    animation: neptune 10s linear infinite;
+}
+
+@keyframes neptune {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.uranus {
+    width: 450px;
+    height: 450px;
+    margin: auto;
+    border-radius: 50%;
+    position: fixed;
+    top: 90px;
+    left: 450px;
+    animation: neptune 90s linear infinite;
+}
+
+.uranus img {
+    position: absolute;
+    width: 50px;
+    top: -20px;
+    left: 220px;
+    animation: neptune 10s linear infinite;
+}
+
+.saturn {
+    width: 380px;
+    height: 380px;
+    margin: auto;
+    border-radius: 50%;
+    position: fixed;
+    top: 125px;
+    left: 485px;
+    animation: neptune 70s linear infinite;
+}
+
+.saturn img {
+    position: absolute;
+    width: 50px;
+    top: -20px;
+    left: 220px;
+    animation: neptune 10s linear infinite;
+}
+
+.jupiter {
+    width: 320px;
+    height: 320px;
+    margin: auto;
+    border-radius: 50%;
+    position: fixed;
+    top: 155px;
+    left: 515px;
+    animation: neptune 60s linear infinite;
+}
+
+.jupiter img {
+    position: absolute;
+    width: 50px;
+    top: 0px;
+    left: 220px;
+    animation: neptune 10s linear infinite;
+}
+
+.mars {
+    width: 270px;
+    height: 270px;
+    margin: auto;
+    border-radius: 50%;
+    position: fixed;
+    top: 180px;
+    left: 540px;
+    animation: neptune 50s linear infinite;
+}
+
+.mars img {
+    position: absolute;
+    width: 40px;
+    top: 30px;
+    left: 220px;
+    animation: neptune 10s linear infinite;
+}
+
+.earth {
+    width: 230px;
+    height: 230px;
+    margin: auto;
+    border-radius: 50%;
+    position: fixed;
+    top: 200px;
+    left: 565px;
+    animation: neptune 40s linear infinite;
+}
+
+.earth img {
+    position: absolute;
+    width: 50px;
+    top: 55px;
+    left: 200px;
+    animation: neptune 10s linear infinite;
+}
+
+.venus {
+    width: 170px;
+    height: 170px;
+    margin: auto;
+    border-radius: 50%;
+    position: fixed;
+    top: 227px;
+    left: 596px;
+    animation: neptune 30s linear infinite;
+}
+
+.venus img {
+    position: absolute;
+    width: 50px;
+    top: 55px;
+    left: 135px;
+    animation: neptune 10s linear infinite;
+}
+
+.mercury {
+    width: 120px;
+    height: 120px;
+    margin: auto;
+    border-radius: 50%;
+    position: fixed;
+    top: 250px;
+    left: 620px;
+    animation: neptune 20s linear infinite;
+}
+
+.mercury img {
+    position: absolute;
+    width: 50px;
+    top: 55px;
+    left: 85px;
+    animation: neptune 10s linear infinite;
+}
+
+.sun {
+    width: 100px;
+    height: 100px;
+    margin: auto;
+    border-radius: 50%;
+    position: fixed;
+    top: 250px;
+    left: 620px;
+}
+
+.sun img {
+    width: 50px;
+    border-radius: 50%;
+    position: absolute;
+    top: 30px;
+    left: 30px;
+}
